@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="220" align="center" valign="middle">
-      <img src="./avatar.png" alt="Victor Grigoras" width="200" />
+      <img src="./avatar.svg" alt="Victor Grigoras" width="200" />
     </td>
     <td valign="middle">
       <img src="./name.svg" alt="Victor Grigoras" width="100%" />
