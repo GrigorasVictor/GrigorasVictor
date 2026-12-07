@@ -1,0 +1,24 @@
+<svg width="560" height="222" viewBox="0 0 560 222" xmlns="http://www.w3.org/2000/svg">
+  <rect width="560" height="222" fill="#0d1117" />
+
+  
+  <text x="16" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" xml:space="preserve">
+    <tspan x="16" dy="0" fill="#e6edf3">__     __  ___   ____   _____    ___    ____  <animate attributeName="fill" values="#e6edf3;#7ee787;#e6edf3" dur="6s" begin="0.0s" repeatCount="indefinite" /></tspan>
+    <tspan x="16" dy="15" fill="#e6edf3">\ \   / / |_ _| / ___| |_   _|  / _ \  |  _ \ <animate attributeName="fill" values="#e6edf3;#7ee787;#e6edf3" dur="6s" begin="0.25s" repeatCount="indefinite" /></tspan>
+    <tspan x="16" dy="15" fill="#e6edf3"> \ \ / /   | |  | |      | |   | | | | | |_) |<animate attributeName="fill" values="#e6edf3;#7ee787;#e6edf3" dur="6s" begin="0.5s" repeatCount="indefinite" /></tspan>
+    <tspan x="16" dy="15" fill="#e6edf3">  \ V /    | |  | |___   | |   | |_| | |  _ &lt; <animate attributeName="fill" values="#e6edf3;#7ee787;#e6edf3" dur="6s" begin="0.75s" repeatCount="indefinite" /></tspan>
+    <tspan x="16" dy="15" fill="#e6edf3">   \_/    |___| \____|   |_|    \___/  |_| \_\<animate attributeName="fill" values="#e6edf3;#7ee787;#e6edf3" dur="6s" begin="1.0s" repeatCount="indefinite" /></tspan>
+  </text>
+
+  
+  <text x="16" y="114" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" xml:space="preserve">
+    <tspan x="16" dy="0" fill="#c9d1d9">  ____   ____    ___    ____    ___    ____       _      ____  <animate attributeName="fill" values="#c9d1d9;#7ee787;#c9d1d9" dur="6s" begin="0.4s" repeatCount="indefinite" /></tspan>
+    <tspan x="16" dy="15" fill="#c9d1d9"> / ___| |  _ \  |_ _|  / ___|  / _ \  |  _ \     / \    / ___| <animate attributeName="fill" values="#c9d1d9;#7ee787;#c9d1d9" dur="6s" begin="0.65s" repeatCount="indefinite" /></tspan>
+    <tspan x="16" dy="15" fill="#c9d1d9">| |  _  | |_) |  | |  | |  _  | | | | | |_) |   / _ \   \___ \ <animate attributeName="fill" values="#c9d1d9;#7ee787;#c9d1d9" dur="6s" begin="0.9s" repeatCount="indefinite" /></tspan>
+    <tspan x="16" dy="15" fill="#c9d1d9">| |_| | |  _ &lt;   | |  | |_| | | |_| | |  _ &lt;   / ___ \   ___) |<animate attributeName="fill" values="#c9d1d9;#7ee787;#c9d1d9" dur="6s" begin="1.15s" repeatCount="indefinite" /></tspan>
+    <tspan x="16" dy="15" fill="#c9d1d9"> \____| |_| \_\ |___|  \____|  \___/  |_| \_\ /_/   \_\ |____/ <animate attributeName="fill" values="#c9d1d9;#7ee787;#c9d1d9" dur="6s" begin="1.4s" repeatCount="indefinite" /></tspan>
+  </text>
+
+  
+  <text x="16" y="204" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5"><tspan fill="#7ee787">$</tspan> ./build --ship <tspan fill="#7ee787">█<animate attributeName="opacity" values="1;0" dur="1.1s" calcMode="discrete" repeatCount="indefinite" /></tspan></text>
+</svg>
