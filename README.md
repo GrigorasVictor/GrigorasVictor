@@ -1,22 +1,38 @@
 <p>
-  <img src="./avatar.svg" alt="Victor Grigoras" width="210" />
+  <img src="./avatar.png" alt="Victor Grigoras" width="210" />
   &nbsp;&nbsp;&nbsp;
   <img src="./name.svg" alt="Victor Grigoras" width="540" />
 </p>
 
-```console
-$ whoami
+<pre>
+<b>$ whoami</b>
 Victor Grigoras -- software developer
 
-$ cat about.txt
+<b>$ cat ./about.txt</b>
 I build software to solve real problems and make something that matters.
 A lot of my work leans into AI/ML and dev tooling, but I don't box myself
 into one lane -- if something is worth building, I figure it out and ship it.
-```
+</pre>
 
-<br/>
+<pre>
+<b>$ tree -L 1 ./projects</b>
+./projects
+├── <a href="https://github.com/GrigorasVictor/ai-interviewer">ai-interviewer</a>        AI mock interview tool with structured feedback
+├── <a href="https://github.com/GrigorasVictor/RoSubMaster">RoSubMaster</a>           Romanian subtitle processing, syncing &amp; cleanup
+├── <a href="https://github.com/GrigorasVictor/PyVisionAnnotator">PyVisionAnnotator</a>     Python tool for annotating computer vision datasets
+└── <a href="https://grigorasvictor.github.io/">...more</a>               Full archive &amp; projects on grigorasvictor.github.io
+</pre>
 
-### `$ ls ./projects`  - [`ai-interviewer`](https://github.com/GrigorasVictor/ai-interviewer) — AI mock interview tool for practicing questions and getting structured feedback. - [`RoSubMaster`](https://github.com/GrigorasVictor/RoSubMaster) — Utility for processing, syncing, and managing Romanian subtitles. - [`PyVisionAnnotator`](https://github.com/GrigorasVictor/PyVisionAnnotator) — Python tool for annotating images and preparing computer vision datasets.  `...` and many more on [grigorasvictor.github.io](https://grigorasvictor.github.io/)  ### `$ cat ./links`
+<pre>
+<b>$ cat ./stack.conf</b>
+[ai / ml]       LLMs, computer vision, applied AI systems
+[engineering]   Python, CLI &amp; dev tooling, automation, web apps
+[environment]   Linux, Docker, Git
+[currently]     building practical AI tools &amp; shipping side projects
+</pre>
 
-`site` &nbsp;&nbsp;&nbsp; [grigorasvictor.github.io](https://grigorasvictor.github.io/)  
-`github` &nbsp; [github.com/GrigorasVictor](https://github.com/GrigorasVictor)
+<pre>
+<b>$ cat ./links</b>
+site     -&gt;  <a href="https://grigorasvictor.github.io/">grigorasvictor.github.io</a>
+github   -&gt;  <a href="https://github.com/GrigorasVictor">github.com/GrigorasVictor</a>
+</pre>
