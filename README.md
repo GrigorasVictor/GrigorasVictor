@@ -1,38 +1,48 @@
-<p>
-  <img src="./avatar.png" alt="Victor Grigoras" width="210" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="./name.svg" alt="Victor Grigoras" width="540" />
-</p>
+<div align="center">
+  <img src="./name.svg" alt="Victor Grigoras" width="840" />
+</div>
 
-<pre>
-<b>$ whoami</b>
-Victor Grigoras -- software developer
+<br/>
 
-<b>$ cat ./about.txt</b>
-I build software to solve real problems and make something that matters.
-A lot of my work leans into AI/ML and dev tooling, but I don't box myself
-into one lane -- if something is worth building, I figure it out and ship it.
-</pre>
+<div align="center">
+  <img src="./avatar.svg" alt="Victor Grigoras ASCII Avatar" width="265" />
+  &nbsp;&nbsp;
+  <img src="./neofetch.svg" alt="Neofetch Info" width="560" />
+</div>
 
-<pre>
-<b>$ tree -L 1 ./projects</b>
-./projects
-├── <a href="https://github.com/GrigorasVictor/ai-interviewer">ai-interviewer</a>        AI mock interview tool with structured feedback
-├── <a href="https://github.com/GrigorasVictor/RoSubMaster">RoSubMaster</a>           Romanian subtitle processing, syncing &amp; cleanup
-├── <a href="https://github.com/GrigorasVictor/PyVisionAnnotator">PyVisionAnnotator</a>     Python tool for annotating computer vision datasets
-└── <a href="https://grigorasvictor.github.io/">...more</a>               Full archive &amp; projects on grigorasvictor.github.io
-</pre>
+<br/>
 
-<pre>
-<b>$ cat ./stack.conf</b>
-[ai / ml]       LLMs, computer vision, applied AI systems
-[engineering]   Python, CLI &amp; dev tooling, automation, web apps
-[environment]   Linux, Docker, Git
-[currently]     building practical AI tools &amp; shipping side projects
-</pre>
+<div align="center">
+  <a href="https://grigorasvictor.github.io/">
+    <img src="./projects.svg" alt="Projects" width="840" />
+  </a>
+  <br/>
+  <sub>
+    <code>~/projects</code>&nbsp;&nbsp;
+    <a href="https://github.com/GrigorasVictor/ai-interviewer">ai-interviewer</a> &middot;
+    <a href="https://github.com/GrigorasVictor/RoSubMaster">RoSubMaster</a> &middot;
+    <a href="https://github.com/GrigorasVictor/PyVisionAnnotator">PyVisionAnnotator</a> &middot;
+    <a href="https://grigorasvictor.github.io/">all projects</a>
+  </sub>
+</div>
 
-<pre>
-<b>$ cat ./links</b>
-site     -&gt;  <a href="https://grigorasvictor.github.io/">grigorasvictor.github.io</a>
-github   -&gt;  <a href="https://github.com/GrigorasVictor">github.com/GrigorasVictor</a>
-</pre>
+<br/>
+
+<div align="center">
+  <img src="./languages.svg" alt="Languages" width="840" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./heatmap.svg" alt="Git Commit Heatmap" width="840" />
+</div>
+
+<br/>
+
+<div align="center">
+  <code>~/links</code>&nbsp;&nbsp;
+  <a href="https://github.com/GrigorasVictor">GitHub</a> &middot;
+  <a href="https://grigorasvictor.github.io/">Website</a> &middot;
+  <a href="mailto:victorandreidev@gmail.com">Email</a>
+</div>
